@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+playwright
+langchain
+langchain-openai
+langchain-community
+requests
+beautifulsoup4
+python-dotenv
